@@ -1,0 +1,77 @@
+/* Default Fonts */
+body {
+  font-family: Roboto, Helvetica, sans-serif;
+}
+
+/* Heading 1 */
+h1 {
+  font-size: 16px;
+  color: #444444;
+}
+
+/* Container Class */
+.container {
+  text-align: center;
+  margin: 5px;
+  font-size: 13px;
+}
+
+/* Offers */
+.offer {
+  display: inline-block;
+  width: 400px;
+  margin: 4px;
+  text-align: center;
+  border: 1px solid #cccccc;
+}
+
+/* Offer Title */
+.offer-title {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #00b3b3;
+  margin: 0;
+  padding: 15px;
+}
+
+/* Offer Contents */
+.offer-contents {
+  padding: 20px;
+  background-color: #fafafa;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  background-color: #ffffff;
+  border-spacing: 0;
+}
+
+th {
+  font-size: 12px;
+  font-weight: bold;
+  color: #777777;
+  padding: 10px;
+  margin: 0;
+  text-align: left;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+td {
+  font-weight: 200;
+  color: #444444;
+  padding-left: 10px;
+  padding-right: 10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin: 0;
+  text-align: left;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+/* Total Cost Price */
+.final-value {
+  font-weight: bold;
+  color: #2222ff;
+}
